@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Home</title>
+     <link rel="stylesheet" href="./style.css/navbar.css"/>
+     <link rel="stylesheet" href="./style.css/form.css"/>
+     <script src="app.js" defer></script>
+</head>
+<body>
+    <div>
+        <nav>
+            <h1>Spacial book</h1>  
+            <a href="#" id="btn">Add books</a>
+        </nav>
+        <div
+            id="form"
+         class="box" style="background-color: antiquewhite; display: flex;">
+        <div class="form" style="background-color: white;">
+            <h1 class="text">Add book</h1>
+            <form action="">
+                <div style="display: grid;">
+                <label for="">Book Name</label>
+                <input
+                id="name"
+                 type="text" style="border: 1px solid rgb(72, 72, 209); outline: 0; height:50px ; width: 100%;">
+                </div>
+                <div style="display: grid;">
+                    <label for="image">Book Image</label>
+                <input
+                id="photo"
+                type="file" style="border: 1px solid rgb(72, 72, 209); outline: 0; height:50px ; width: 100%;">
+                </div>
+                <div style="display: hidden;">
+                    <label for="Descrip">Explanation</label>
+                <textarea name="" id="description" style="height: 170px;border: 1px solid rgb(72, 72,209); outline: 0; resize: none;width: 100%;"></textarea>
+                </div>
+                <button id="addBtn">Add</button>
+            </form>
+        </div>
+        </div>
+    </div>
+</body>
+</html>

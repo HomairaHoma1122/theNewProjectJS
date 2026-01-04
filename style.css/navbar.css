@@ -1,0 +1,25 @@
+nav{
+    padding: 7px 18px;
+    width: 99%;
+    background-color: orangered;
+    color: grey;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 12px;
+}
+nav h1{
+    font-family: sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+}
+nav a{
+    padding: 8px 20px;
+    background-color: cadetblue;
+    color: white;
+    display: hidden;
+    text-decoration: none;
+    border-radius: 6px;
+    font-family: serif;
+}
